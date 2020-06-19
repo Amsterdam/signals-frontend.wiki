@@ -1,4 +1,4 @@
-# AFVAL
+# afval
 
 ### Heeft u een vermoeden waar het afval vandaan komt?
 
@@ -6,7 +6,7 @@
 
 ### Weet u het nummer van de container?
 
-# OVERLASTBEDRIJVENENHORECA
+# overlastBedrijvenEnHoreca
 
 ### Uw melding gaat over:
 * Horecabedrijf, zoals een café, restaurant, snackbar of kantine
@@ -88,6 +88,7 @@
 * Ja, u mag contact met mij opnemen
 * Nee, liever geen contact
 
+Let op! Vul uw telefoonnummer in op de volgende pagina
 
 ### Mogen we u nu bellen?
 * Binnen 30 minuten
@@ -98,8 +99,10 @@
 
 ### Waarom heeft u liever geen contact?
 
+Uw gegevens worden vertrouwelijk behandeld en worden niet aan de (horeca)ondernemer of organisator bekend gemaakt.
+Anonieme meldingen krijgen een lage prioriteit.
 
-# OVERLASTINDEOPENBARERUIMTE
+# overlastInDeOpenbareRuimte
 
 ### Zijn er nog meer dingen die u ons kunt vertellen over hoe het wrak eruit ziet en de plek waar het ligt? (Bijvoorbeeld: kenteken, merk, kleur, roest, zonder wielen)
 
@@ -107,7 +110,7 @@
 
 ### Zijn er nog meer dingen die u ons kunt vertellen over de kenmerken van de auto, bus of motor? (Bijvoorbeeld: kenteken, merk en kleur)
 
-# OVERLASTOPHETWATER
+# overlastOpHetWater
 
 ### Gaat de melding over een rondvaartboot?
 * Ja
@@ -187,12 +190,23 @@
 
 ### Zijn er nog meer dingen die u ons kunt vertellen over deze situatie? (Bijvoorbeeld: "er lekt olie", "gevaar voor andere boten", etc.)
 
-# OVERLASTVANDIEREN
+# overlastVanDieren
 
+Let op: u kunt met dit formulier een melding doen van:
+dierplagen (ratten, ganzen, duiven, meeuwen,wespen, etc)
+dode dieren op straat, met uitzondering van dode huisdieren en dode vogels
+Voor dode huisdieren en dode vogels op straat kunt u contact opnemen met 
+Dierenambulance Amsterdam
+.
+Voor alle andere gevallen: bezoek onze pagina: 
+Melden van zieke, mishandelde en dode dieren, of overlast van dieren
+.
 
-# OVERLASTPERSONENENGROEPEN
+# overlastPersonenEnGroepen
 
-[object Object]
+Weet u de naam van de jongere(n)? Gebruik dan het formulier 
+Melding zorg en woonoverlast
+. Dan komt uw melding direct bij het juiste team terecht.
 
 ### Om hoe veel personen gaat het (ongeveer)?
 * 1 - 3
@@ -206,12 +220,15 @@
 
 ### Geef aan op welke momenten het gebeurt
 
-# WEGENVERKEERSTRAATMEUBILAIR
+# wegenVerkeerStraatmeubilair
 
 ### Hebt u een naam of nummer van de brug?
 
 ### Hebt u verteld om wat voor soort wegdek het gaat? (Bijvoorbeeld: asfalt, klinkers of stoeptegels)
 
+Let op:
+Is het glad bij een trein-, bus- of metrostation? Neem dan contact op met de NS of GVB:
+gvb.nl/klantenservice
 
 ### Wat is het probleem?
 * Lamp doet het niet
@@ -233,6 +250,7 @@ Bel direct 14 020. U hoeft dit formulier niet meer verder in te vullen.
 
 ### Kies de lamp of lantaarnpaal waar het om gaat (U kunt meer dan een keuze maken)
 
+De lamp of lantaarnpaal staat niet op de kaart
 
 ### Wat is het nummer op de lamp of lantaarnpaal?
 
@@ -253,6 +271,7 @@ Bel direct 14 020. U hoeft dit formulier niet meer verder in te vullen.
 
 ### Selecteer de klok waar het om gaat
 
+De klok staat niet op de kaart
 
 ### Weet u het nummer dat op de klok staat?
 
@@ -300,11 +319,13 @@ Bel direct 14 020. U hoeft dit formulier niet meer verder in te vullen.
 * Ja, dat ik wil ik
 * Nee, ik wil direct verder gaan
 
-[object Object]
+Woont u in Nieuw-West of in Oost? Dan doet u uw aanvraag op een andere manier: kijk op de pagina 
+Hoe kan ik een fietsenrek aanvragen?
+.
 
 ### Fietsenrek of 'nietje' aanvragen
 
-# WONEN
+# wonen
 
 ### Uw melding gaat over:
 * Illegale toeristische verhuur in een woning of woonboot
@@ -406,6 +427,8 @@ Bel direct 14 020. U hoeft dit formulier niet meer verder in te vullen.
 * Ik neem telefonisch contact op
 * Ik ga verder met dit meldformulier
 
+Bel nu met 14 020
+Vraag naar team Vakantieverhuur. U wordt direct doorverbonden met een medewerker. Handhaving gaat, indien mogelijk, binnen 24 uur langs.
 
 ### Hoeveel toeristen zijn er meestal in de woning?
 * 4 of minder personen
