@@ -3,7 +3,7 @@ In case of the prediction service it looks like this:
 
 `cy.route('POST', '**/signals/category/prediction', 'fixture:klok.json').as('prediction');`
 
-If there is a POST request with ‘**/signals/category/prediction’, then the fixture klok.json will be the response:
+If there is a POST request with `**/signals/category/prediction`, then the fixture klok.json will be the response:
 `{`
   `"hoofdrubriek": [`
     `[`
