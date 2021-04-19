@@ -21,15 +21,19 @@ export const questionsToMarkdown = questions => {
   let lines = [];
 
   Object.entries(questions).forEach(([categoryName, options]) => {
-    lines.push(`# ${categoryName}`);
-    lines.push('');
-    Object.entries(options.controls).forEach(([questionId, question]) => {
+    lines.push(`# Categorie: ${categoryName}`);
+
+
+    Object.entries(options).forEach(([questionId, question]) => {
       if (questionId.startsWith('$field_0') || questionId.startsWith('custom_text')) return;
 
+      // Remove duplicate questions
+      if (lines.some(line => (line).includes(question.meta.label))) return;
+
       if (question.meta.subtitle) {
-        lines.push(`### ${question.meta.label} (${question.meta.subtitle})`);
+        lines.push(`Q: **${question.meta.label}${question?.options?.validators.includes('required') ? ' (niet verplicht)' : ''}** (${question.meta.subtitle})`);
       } else if (question.meta.label) {
-        lines.push(`### ${question.meta.label}`);
+        lines.push(`Q: **${question.meta.label}${question?.options?.validators.includes('required') ? ' (niet verplicht)' : ''}**`);
         if (question.meta.subtitle) lines.push(question.meta.subtitle);
       } else if (Array.isArray(question.meta.value)) {
         lines = lines.concat(parseQuestion(question.meta.value));
@@ -37,7 +41,7 @@ export const questionsToMarkdown = questions => {
         lines.push(question.meta.value);
       }
 
-      if (question.meta.values) Object.values(question.meta.values).forEach(answer => { lines.push(`* ${answer}`); });
+      if (question.meta.values) Object.values(question.meta.values).forEach((answer, aIndex) => { lines.push(`A ${aIndex + 1}: ${answer}`); });
 
       lines.push('');
     });
@@ -85,6 +89,7 @@ import { questionsToJSON } from './question-dumper';
 
 const allQuestions = {
   afval,
+  civieleConstructies,
   overlastBedrijvenEnHoreca,
   overlastInDeOpenbareRuimte,
   overlastOpHetWater,
